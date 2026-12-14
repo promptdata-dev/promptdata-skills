@@ -1,0 +1,37 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "promptdata",
+  "owner": {
+    "name": "PromptData",
+    "email": "hello@promptdata.dev",
+    "url": "https://promptdata.dev"
+  },
+  "metadata": {
+    "description": "Agent skills for answer engine optimization (AEO) with PromptData: track prompts across AI platforms, read citations and brand mentions, and fix what answers get wrong.",
+    "version": "1.3.0"
+  },
+  "plugins": [
+    {
+      "name": "promptdata",
+      "source": "./",
+      "description": "The PromptData skill plus six AEO method skills (prompt portfolio, visibility audit, citation sources, answer accuracy, content fixes, tracking report), with the hosted PromptData MCP server.",
+      "version": "1.3.0",
+      "author": {
+        "name": "PromptData",
+        "email": "hello@promptdata.dev",
+        "url": "https://promptdata.dev"
+      },
+      "homepage": "https://promptdata.dev/docs/skills",
+      "repository": "https://github.com/promptdata-dev/promptdata-skills",
+      "license": "MIT",
+      "keywords": ["aeo", "geo", "ai-visibility", "llm-seo", "mcp", "brand-mentions", "citations"],
+      "category": "marketing",
+      "mcpServers": {
+        "promptdata": {
+          "type": "http",
+          "url": "https://mcp.promptdata.dev/mcp"
+        }
+      }
+    }
+  ]
+}
