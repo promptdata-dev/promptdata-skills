@@ -1,0 +1,38 @@
+{
+  "name": "promptdata-aeo",
+  "displayName": "PromptData AEO Skills & MCP",
+  "version": "1.0.0",
+  "description": "7 open-source AEO skills (SKILL.md) and remote OAuth MCP server for PromptData: prompt portfolios, visibility audits, citation sources, accuracy checks, content fixes, and recurring tracking across 12 AI platforms.",
+  "author": {
+    "name": "PromptData",
+    "email": "hello@promptdata.dev",
+    "url": "https://promptdata.dev"
+  },
+  "homepage": "https://promptdata.dev/docs/skills",
+  "documentationUrl": "https://promptdata.dev/docs/mcp",
+  "supportUrl": "https://github.com/promptdata-dev/promptdata-skills/issues",
+  "privacyPolicyUrl": "https://promptdata.dev/legal/privacy",
+  "termsOfServiceUrl": "https://promptdata.dev/legal/terms",
+  "repository": "https://github.com/promptdata-dev/promptdata-skills",
+  "license": "MIT",
+  "keywords": [
+    "aeo",
+    "geo",
+    "ai-visibility",
+    "ai-search",
+    "seo",
+    "mcp",
+    "chatgpt",
+    "perplexity",
+    "google-ai-mode",
+    "brand-mentions",
+    "agent-skills",
+    "claude-code",
+    "cursor",
+    "codex"
+  ],
+  "skills": [
+    "./skills"
+  ],
+  "mcpServers": "./.mcp.json"
+}

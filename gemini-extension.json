@@ -1,0 +1,10 @@
+{
+  "name": "promptdata-aeo",
+  "version": "1.0.0",
+  "description": "7 open-source AEO agent skills (SKILL.md) and hosted OAuth MCP server for PromptData: track brand mentions, cited sources, and answer accuracy across 12 AI platforms with pay-per-answer credits.",
+  "mcpServers": {
+    "promptdata": {
+      "httpUrl": "https://mcp.promptdata.dev/mcp"
+    }
+  }
+}

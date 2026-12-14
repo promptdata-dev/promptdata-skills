@@ -1,0 +1,43 @@
+{
+  "name": "promptdata-aeo",
+  "version": "1.0.0",
+  "description": "7 open-source AEO skills (SKILL.md) and remote OAuth MCP server for PromptData: track brand mentions, cited sources, and answer accuracy across 12 AI platforms (ChatGPT, Google AI Mode, Gemini, Claude, Perplexity, Copilot, Grok, and more).",
+  "author": {
+    "name": "PromptData",
+    "url": "https://promptdata.dev"
+  },
+  "homepage": "https://promptdata.dev/docs/skills",
+  "repository": "https://github.com/promptdata-dev/promptdata-skills",
+  "license": "MIT",
+  "category": "marketing",
+  "keywords": [
+    "aeo",
+    "geo",
+    "ai-visibility",
+    "ai-search",
+    "seo",
+    "mcp",
+    "chatgpt",
+    "perplexity",
+    "google-ai-mode",
+    "brand-mentions",
+    "agent-skills",
+    "cursor",
+    "claude-code",
+    "codex"
+  ],
+  "tags": [
+    "aeo",
+    "geo",
+    "seo",
+    "ai-visibility",
+    "mcp",
+    "skills",
+    "citations"
+  ],
+  "skills": [
+    "./skills"
+  ],
+  "mcpServers": "./.mcp.json",
+  "logo": "https://promptdata.dev/icon-512.png"
+}

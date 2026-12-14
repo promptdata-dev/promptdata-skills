@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.promptdata/mcp",
+  "title": "PromptData",
+  "description": "Pay-per-answer AI visibility API & MCP across 12 platforms: answers, citations, brand mentions.",
+  "version": "1.0.0",
+  "websiteUrl": "https://promptdata.dev",
+  "repository": {
+    "url": "https://github.com/promptdata-dev/promptdata-skills",
+    "source": "github"
+  },
+  "icons": [
+    { "src": "https://promptdata.dev/icon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] },
+    { "src": "https://promptdata.dev/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.promptdata.dev/mcp"
+    }
+  ]
+}

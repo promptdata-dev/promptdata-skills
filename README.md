@@ -2,7 +2,7 @@
 
 Skills that teach an AI agent to do answer engine optimization (AEO) with [PromptData](https://promptdata.dev): ask ChatGPT, Gemini, Claude, Perplexity and eight other AI platforms the prompts your buyers ask, see which sources they cite and whether your brand comes up, then fix what the answers get wrong.
 
-PromptData is a pay-per-answer AI visibility API and a hosted MCP server with OAuth sign-in. It covers 12 platforms. There is no monthly subscription: you buy credits, credits you buy stay in your account with no monthly reset, and a run that fails costs nothing. Current rates are on the [pricing page](https://promptdata.dev/pricing) and in the [platforms endpoint](https://promptdata.dev/api/v1/platforms).
+PromptData is a pay-per-answer AI visibility API and a hosted MCP server with OAuth sign-in. It covers 12 platforms. There is no monthly subscription: you buy credits, credits you buy stay in your account with no monthly reset, and a run that fails costs nothing. Current rates are on the [pricing page](https://promptdata.dev/pricing) and in the [platforms endpoint](https://api.promptdata.dev/v1/platforms).
 
 ## Set up
 
@@ -15,14 +15,20 @@ claude mcp add --transport http promptdata https://mcp.promptdata.dev/mcp
 Install the skills:
 
 ```sh
-npx skills add promptdata.dev
+npx skills add promptdata.dev --skill '*' -y
 ```
 
 Or add this repo as a Claude Code plugin marketplace, which installs the skills and the MCP server together:
 
 ```
 /plugin marketplace add promptdata-dev/promptdata-skills
-/plugin install promptdata@promptdata
+/plugin install promptdata-aeo@promptdata-skills
+```
+
+In Gemini CLI, install it as an extension:
+
+```sh
+gemini extensions install https://github.com/promptdata-dev/promptdata-skills
 ```
 
 Other agents (Cursor, Codex, VS Code and the rest) are covered in the [MCP docs](https://promptdata.dev/docs/mcp). If you'd rather hand the whole setup to your agent, give it [setup.md](https://promptdata.dev/setup.md).
@@ -46,7 +52,7 @@ Each skill is a folder with a `SKILL.md`. They're the same files served at [prom
 - [promptdata.dev](https://promptdata.dev)
 - [Facts](https://promptdata.dev/facts): what PromptData is, in one page
 - [Pricing](https://promptdata.dev/pricing)
-- [Platforms and rates (JSON)](https://promptdata.dev/api/v1/platforms)
+- [Platforms and rates (JSON)](https://api.promptdata.dev/v1/platforms)
 - [MCP server docs](https://promptdata.dev/docs/mcp)
 - [Agent setup](https://promptdata.dev/setup.md)
 - [OpenAPI spec](https://promptdata.dev/openapi.json)

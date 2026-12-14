@@ -1,37 +1,40 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "promptdata",
+  "name": "promptdata-skills",
   "owner": {
     "name": "PromptData",
-    "email": "hello@promptdata.dev",
     "url": "https://promptdata.dev"
   },
   "metadata": {
-    "description": "Agent skills for answer engine optimization (AEO) with PromptData: track prompts across AI platforms, read citations and brand mentions, and fix what answers get wrong.",
-    "version": "1.3.0"
+    "description": "7 open-source AEO agent skills and hosted OAuth MCP server for tracking brand mentions, cited sources, and answer accuracy across 12 AI platforms with pay-per-answer credits.",
+    "version": "1.0.0"
   },
   "plugins": [
     {
-      "name": "promptdata",
+      "name": "promptdata-aeo",
       "source": "./",
-      "description": "The PromptData skill plus six AEO method skills (prompt portfolio, visibility audit, citation sources, answer accuracy, content fixes, tracking report), with the hosted PromptData MCP server.",
-      "version": "1.3.0",
+      "description": "7 open-source AEO skills (SKILL.md) plus PromptData's remote OAuth MCP server across ChatGPT, Google AI Mode, Gemini, Claude, Perplexity, Copilot, Grok, and search.",
       "author": {
         "name": "PromptData",
-        "email": "hello@promptdata.dev",
         "url": "https://promptdata.dev"
       },
       "homepage": "https://promptdata.dev/docs/skills",
       "repository": "https://github.com/promptdata-dev/promptdata-skills",
       "license": "MIT",
-      "keywords": ["aeo", "geo", "ai-visibility", "llm-seo", "mcp", "brand-mentions", "citations"],
       "category": "marketing",
-      "mcpServers": {
-        "promptdata": {
-          "type": "http",
-          "url": "https://mcp.promptdata.dev/mcp"
-        }
-      }
+      "keywords": [
+        "aeo",
+        "geo",
+        "ai-visibility",
+        "ai-search",
+        "seo",
+        "mcp",
+        "brand-mentions",
+        "citations",
+        "claude-code",
+        "cursor",
+        "codex"
+      ]
     }
   ]
 }
