@@ -3,7 +3,7 @@
   "name": "dev.promptdata/mcp",
   "title": "PromptData",
   "description": "Pay-per-answer AI visibility API & MCP across 12 platforms: answers, citations, brand mentions.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://promptdata.dev",
   "repository": {
     "url": "https://github.com/promptdata-dev/promptdata-skills",
